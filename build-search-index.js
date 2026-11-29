@@ -7,6 +7,7 @@ const PAGES = [
   { file: "index.html", label: "Home" },
   { file: "position-and-movement.html", label: "Position and Movement" },
   { file: "force-and-motion.html", label: "Force and Motion" },
+  { file: "work-energy-and-power.html", label: "Work, Energy and Power" },
   { file: "glossary.html", label: "Glossary" },
 ];
 

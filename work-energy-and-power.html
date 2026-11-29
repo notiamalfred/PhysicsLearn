@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work, Energy and Power — PhysicsLearn</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Physics<span>Learn</span></a>
+      <div class="skill-search" role="search">
+        <div class="skill-search__field">
+          <svg class="skill-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label class="visually-hidden" for="skillSearch">Search topics</label>
+          <input id="skillSearch" type="search" placeholder="Search topics…  (press / )" autocomplete="off" spellcheck="false" aria-describedby="skillSearchStatus">
+          <button id="skillSearchClear" class="skill-search__clear" type="button" hidden aria-label="Clear search">&times;</button>
+          <div id="searchResults" class="search-results" hidden></div>
+        </div>
+        <p id="skillSearchStatus" class="skill-search__status" role="status" aria-live="polite"></p>
+      </div>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav"><ul class="nav-links" id="main-menu"></ul></nav>
+    </div>
+  </header>
+
+  <section class="skill-page">
+    <div class="container">
+      <h2>Chapter 11: Work, Energy and Power</h2>
+      <p class="section-subtitle">Work, mechanical energy, the law of conservation of energy and power.</p>
+      <div class="part-nav">
+        <a class="part-btn" href="#part-notes">Revision Notes</a>
+        <a class="part-btn" href="#part-examples">Worked Examples</a>
+        <a class="part-btn" href="#part-scans">Original Scans</a>
+      </div>
+      <h2 class="part-heading" id="part-notes">Revision Notes</h2>
+      <div class="skill-grid">
+<article class="skill-card note-section" id="s11-1"><h3>11.1 Work and energy</h3>
+<ul class="note-list"><li class="">Work is the energy transferred to or from an object by means of a force acting on the object.</li><li class="">Work is a scalar. It has magnitude but no direction.</li><li class="">The work done by a force acting on an object is equal to the product of the force and displacement of the object in the direction of the force.</li></ul>
+<div class="math-block"><span class="math-line">Work = Force × Displacement in the direction of force</span><span class="math-line"><em>W</em> = <em>Fs</em>   (unit of work: J or N m)</span></div>
+<p class="exam-refs"><span>DSE 2016 (Paper 1A) Q9</span><span>Examples 3–4</span></p>
+<ul class="note-list"><li class="">Work is done only when</li><li class="sub">a net force acts on an object, and</li><li class="sub">force is in the same direction of displacement (Fig.11.1(a)), force is in the opposite direction of displacement (Fig.11.1(b)), or force is at an angle <em>θ</em> (≠90°) to the direction of displacement (Fig.11.1(c)).</li></ul>
+<figure class="note-fig"><img src="images/fig11-p067-1.jpg" alt="Fig. 11.1" loading="lazy"><figcaption>Fig. 11.1</figcaption></figure>
+<ul class="note-list"><li class="">Negative work done (Fig.11.1(b)) means that the object loses energy, e.g. work done by friction or braking force.</li><li class="">If the displacement is perpendicular to the direction of the force (i.e. <em>θ</em> = 90°), no work is done.</li></ul>
+</article>
+<article class="skill-card note-section" id="s11-2"><h3>11.2 Mechanical energy</h3>
+<ul class="note-list"><li class="">The definitions of various types of mechanical energy:</li><li class="sub">Kinetic energy: K.E. gained = Work done by a force</li></ul>
+<ul class="note-list"><li class="sub">Gravitational potential energy: P.E. gained = Work done against gravity</li></ul>
+<ul class="note-list"><li class="sub">Elastic potential energy:</li></ul>
+<div class="math-block"><span class="math-line">K.E. of an object of speed <em>v</em> = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>²</span><span class="math-line">P.E. at a vertical height <em>h</em> = <em>mgh</em></span></div>
+<p>Energy possessed by an elastic object as it is stretched, compressed or bent.</p>
+</article>
+<article class="skill-card note-section" id="s11-3"><h3>11.3 Law of conservation of energy</h3>
+<ul class="note-list"><li class="">The law of conservation of energy states that:</li></ul>
+<p>Energy can neither be created nor destroyed but can change from one form to another.</p>
+<ul class="note-list"><li class="">The mechanical energy of a moving object is the sum of its kinetic energy and potential energy. Mechanical energy conserves if it is a constant during the motion.</li><li class="">The mechanical energy of an object conserves when it</li><li class="sub">falls freely under gravity, or</li><li class="sub">swings as a simple pendulum.</li></ul>
+<h4>Free-falling object</h4>
+<ul class="note-list"><li class="">When an object falls freely under gravity, its gravitational potential energy converts into kinetic energy.</li><li class="">Since the object falls for a distance <em>h</em>, the loss in potential energy is <em>mgh</em>.</li><li class="">The speed of the object at <em>A</em> and <em>B</em> are zero and <em>v</em>, respectively. The gain in kinetic energy is <span class="frac"><span>1</span><span>2</span></span><em>mv</em>².</li></ul>
+<figure class="note-fig"><img src="images/fig11-p068-1.jpg" alt="Fig. 11.2" loading="lazy"><figcaption>Fig. 11.2</figcaption></figure>
+<ul class="note-list"><li class="">The sum of the kinetic energy and potential energy is a constant. Therefore,</li></ul>
+<div class="math-block"><span class="math-line"><em>mgh</em> = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>²</span></div>
+<p class="exam-refs"><span>DSE 2016 (Paper 1A) Q8</span><span>Exam MCQ7, 10, 12; Q5</span></p>
+<h4>Simple pendulum</h4>
+<ul class="note-list"><li class="">The sum of kinetic energy and gravitational potential energy of the pendulum bob is a constant.</li><li class="">When the bob swings from <em>A</em> to <em>O</em>, its potential energy converts into kinetic energy.</li></ul>
+<ul class="note-list"><li class="">When the bob swings from <em>O</em> to <em>B</em>, some of its kinetic energy converts into potential energy.</li></ul>
+<div class="math-block"><span class="math-line"><em>mgh</em><sub>A</sub> = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>²</span></div>
+<div class="math-block"><span class="math-line"><span class="frac"><span>1</span><span>2</span></span><em>mv</em>² – <span class="frac"><span>1</span><span>2</span></span><em>mv</em><sub>B</sub>² = <em>mgh</em><sub>B</sub></span></div>
+<figure class="note-fig"><img src="images/fig11-p068-2.jpg" alt="Fig. 11.3" loading="lazy"><figcaption>Fig. 11.3</figcaption></figure>
+<ul class="note-list"><li class="">Work done by tension is zero because it is always perpendicular to the motion.</li></ul>
+</article>
+<article class="skill-card note-section" id="s11-4"><h3>11.4 Power</h3>
+<ul class="note-list"><li class="">Power is defined as the rate of doing work or energy transfer.</li></ul>
+<div class="math-block"><span class="math-line">Power = <span class="frac"><span>Work done</span><span>Time taken</span></span>   or   <em>P</em> = <span class="frac"><span><em>W</em></span><span><em>t</em></span></span></span></div>
+<p class="exam-refs"><span>DSE 2012 (Paper 1A) Q9, DSE 2013 (Paper 1B) Q3</span><span>Example 7</span><span>Exam MCQ17, 19–21; Q8, 13</span></p>
+<ul class="note-list"><li class="">For an object moving with a constant velocity <em>v</em>, under a constant force <em>F</em> acting along the direction of motion,</li></ul>
+<div class="math-block"><span class="math-line"><em>P</em> = <span class="frac"><span><em>W</em></span><span><em>t</em></span></span> = <span class="frac"><span><em>Fs</em></span><span><em>t</em></span></span> = <em>Fv</em>   (unit of power: W or J s<sup>–1</sup>)</span></div>
+</article>
+      </div>
+      <h2 class="part-heading" id="part-examples">Worked Examples</h2>
+      <div class="skill-grid">
+<article class="skill-card note-section" id="ex1"><h3>Example 1</h3>
+<p>The distance between successive markings on a ruler of mass 15 g is 1 cm. A bead of mass 10 g originally placed at the position marked as ‘1’ starts sliding on the ruler. At the same time, the ruler starts moving along a frictionless ground. The initial velocity of the bead and the ruler are 80 cm s<sup>–1</sup> and 20 cm s<sup>–1</sup> relative to the ground, respectively. The bead eventually settles at the position marked as ‘10’ as shown below. What is the loss in total kinetic energy of the bead and the ruler?</p>
+<figure class="note-fig"><img src="images/fig11-p069-1.jpg" alt="Fig. 11.4" loading="lazy"><figcaption>Fig. 11.4</figcaption></figure>
+<p class="options"><span>2.82 × 10<sup>–3</sup> J</span><span>2.05 × 10<sup>–3</sup> J</span><span>1.44 × 10<sup>–3</sup> J</span><span>1.08 × 10<sup>–3</sup> J</span></p>
+<p class="example-answer">Answer: <strong>D</strong></p>
+<h4 class="solution-h">SOLUTION</h4>
+<h5 class="method-h">Problem solving by drawing</h5>
+<p>Take rightward motion as positive. Since the bead moves faster than the ruler initially, the bead is slowed down by the friction between itself and the ruler. On the other hand, the ruler speeds up under this friction. The bead settles on the ruler when they reach a common velocity <em>v</em>₀ at a particular instant <em>t</em> = <em>T</em>. We can draw the following <em>v–t</em> graph to solve the problem.</p>
+<figure class="note-fig"><img src="images/fig11-p069-2.jpg" alt="Figure from the notes" loading="lazy"></figure>
+<p>Note that the area under the <em>v–t</em> graph represents displacement. Since the bead moves from the position marked as ‘1’ to the position marked as ‘10’, the distance it travels is 9 cm longer than the distance the ruler travels, which can be represented by the shaded triangle in the <em>v–t</em> graph. Therefore,</p>
+<div class="math-block"><span class="math-line"><span class="frac"><span>1</span><span>2</span></span>(80 – 20)<em>T</em> = 9</span><span class="math-line"><em>T</em> = 0.3</span></div>
+<aside class="note-box"><strong>Note</strong><p>Area of triangle = <span class="frac"><span>1</span><span>2</span></span><em>bh</em></p></aside>
+<figure class="note-fig"><img src="images/fig11-p070-1.jpg" alt="Figure from the notes" loading="lazy"></figure>
+<p>Let <em>f</em> be the friction between the bead and the ruler.</p>
+<p>Applying <em>v</em> = <em>u</em> + <em>at</em> and <em>a</em> = <span class="frac"><span><em>F</em></span><span><em>m</em></span></span>,</p>
+<p>velocity of the bead at time <em>T</em> = velocity of the ruler at time <em>T</em> = <em>v</em>₀</p>
+<div class="math-block"><span class="math-line">0.8 – <span class="frac"><span><em>f</em></span><span>0.01</span></span>(0.3) = 0.2 + <span class="frac"><span><em>f</em></span><span>0.015</span></span>(0.3)</span><span class="math-line"><em>f</em> = 0.012 N</span></div>
+<p>Assume that the bead and the ruler has travelled distances <em>s</em>₁ and <em>s</em>₂ at time <em>T</em>, respectively. The difference between <em>s</em>₁ and <em>s</em>₂ is 9 cm at time <em>T</em>.</p>
+<p>Final K.E. of the bead = Initial K.E. of the bead – <em>fs</em>₁</p>
+<p>Final K.E. of the ruler = Initial K.E. of the ruler + <em>fs</em>₂</p>
+<p>Total loss in K.E. = <em>f</em> (<em>s</em>₁ – <em>s</em>₂)</p>
+<div class="math-block"><span class="math-line">= (0.012)(0.09)</span><span class="math-line">= 1.08 × 10<sup>–3</sup> J</span></div>
+</article>
+<article class="skill-card note-section" id="ex2"><h3>Example 2</h3>
+<p>Two rectangular trolleys <em>P</em> and <em>Q</em>, travelling on adjacent lanes head towards each other with initial velocities 6 m s<sup>–1</sup> and –4 m s<sup>–1</sup>, respectively. The length of <em>P</em> and <em>Q</em> are 20 cm and 40 cm, respectively. They slide along each other on their side surfaces and then pass through each other. The friction between their side surfaces is <em>f</em>. The lanes can be considered frictionless. The total loss of their kinetic energies is 12 J. The masses of <em>P</em> and <em>Q</em> are 4 kg and 2 kg, respectively. Take rightward motion as positive. Find the final velocity of trolley <em>P</em>.</p>
+<figure class="note-fig"><img src="images/fig11-p070-2.jpg" alt="Fig. 11.5" loading="lazy"><figcaption>Fig. 11.5</figcaption></figure>
+<p class="options"><span>5.69 m s<sup>–1</sup></span><span>5.47 m s<sup>–1</sup></span><span>4.91 m s<sup>–1</sup></span><span>4.75 m s<sup>–1</sup></span></p>
+<p class="example-answer">Answer: <strong>A</strong></p>
+<h4 class="solution-h">SOLUTION</h4>
+<h5 class="method-h">Problem solving by drawing</h5>
+<p>Let’s sketch a <em>v–t</em> graph for the cars to solve this problem. Assume that the front ends and the rear ends of the cars meet at <em>t</em> = 0 and <em>t</em> = <em>T</em>, respectively.</p>
+<figure class="note-fig"><img src="images/fig11-p071-1.jpg" alt="Figure from the notes" loading="lazy"></figure>
+<p>Applying <em>v</em> = <em>u</em> + <em>at</em> and <em>a</em> = <span class="frac"><span><em>F</em></span><span><em>m</em></span></span>,</p>
+<p>velocity of <em>P</em> at time <em>T</em>, <em>v</em><sub>P</sub> = 6 – ( <span class="frac"><span><em>f</em></span><span><em>m</em><sub>P</sub></span></span> )<em>T</em></p>
+<div class="math-block"><span class="math-line"><em>v</em><sub>P</sub> = 6 – <span class="frac"><span><em>f</em></span><span>4</span></span><em>T</em>   ......(1)</span></div>
+<p>velocity of <em>Q</em> at time <em>T</em>, <em>v</em><sub>Q</sub> = (–4) + ( <span class="frac"><span><em>f</em></span><span><em>m</em><sub>Q</sub></span></span> )<em>T</em></p>
+<div class="math-block"><span class="math-line"><em>v</em><sub>Q</sub>= –4 + <span class="frac"><span><em>f</em></span><span>2</span></span><em>T</em>   ......(2)</span></div>
+<p>During <em>t</em> = 0 to <em>t</em> = <em>T</em>,</p>
+<p>total distance the cars travel = sum of the lengths of the cars</p>
+<div class="math-block"><span class="math-line">= 0.2 + 0.4</span><span class="math-line">= 0.6 m</span><span class="math-line"><em>f</em> = <span class="frac"><span>Loss in K.E.</span><span>Total distance travelled</span></span></span><span class="math-line">= <span class="frac"><span>12</span><span>0.6</span></span></span><span class="math-line">= 20 N</span></div>
+<p>Put <em>f</em> = 20 N into (1) and (2),</p>
+<div class="math-block"><span class="math-line"><em>v</em><sub>P</sub> = 6 – 5<em>T</em>  and  <em>v</em><sub>Q</sub> = –4 + 10<em>T</em></span></div>
+<p>Note that the area under the <em>v–t</em> graph represents displacement.</p>
+<p>Area of the trapezium = Total distance the cars travelled</p>
+<div class="math-block"><span class="math-line"><span class="frac"><span>1</span><span>2</span></span> × {[(6 – 5<em>T</em>) – (–4 + 10<em>T</em>)] + [(6 – (–4))]} × <em>T</em> = 0.6</span><span class="math-line">7.5<em>T</em>² – 10<em>T</em> +0.6 = 0</span></div>
+<aside class="note-box"><strong>Note</strong><p>Area of trapezium = <span class="frac"><span>1</span><span>2</span></span> × (<em>a</em> + <em>b</em>) × <em>h</em></p></aside>
+<figure class="note-fig"><img src="images/fig11-p071-2.jpg" alt="Figure from the notes" loading="lazy"></figure>
+<p>Using the quadratic formula to solve for <em>T</em>, we have <em>T</em> = 1.27 s or 0.063 s.</p>
+<p>When <em>T</em> = 1.27 s, <em>v</em><sub>P</sub> = –0.352 m s<sup>–1</sup> (rejected)</p>
+<p>When <em>T</em> = 0.063 s, <em>v</em><sub>P</sub> = 5.69 m s<sup>–1</sup></p>
+</article>
+<article class="skill-card note-section" id="ex3"><h3>Example 3</h3>
+<p>A wooden block of mass 2 kg slides on a rough horizontal surface. The wooden block moves with an initial velocity of 2 m s<sup>–1</sup> and comes to rest after travelling a distance of 5 m.</p>
+<figure class="note-fig"><img src="images/fig11-p072-1.jpg" alt="Fig. 11.6" loading="lazy"><figcaption>Fig. 11.6</figcaption></figure>
+<p>(a) Find the work done by friction. <span class="mark">(2 marks)</span></p>
+<p>(b) Calculate the friction between the contact surfaces. <span class="mark">(2 marks)</span></p>
+<p>(c) Find the time taken by the block for the whole journey. <span class="mark">(4 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a) Work done by friction = Change in K.E.</p>
+<div class="math-block"><span class="math-line">= <span class="frac"><span>1</span><span>2</span></span><em>mv</em>² – <span class="frac"><span>1</span><span>2</span></span><em>mu</em>² <span class="mark">1</span></span><span class="math-line">= 0 – <span class="frac"><span>1</span><span>2</span></span>(2)(2)²</span><span class="math-line">= –4 J <span class="mark">1</span></span></div>
+<p>(b) <em>W</em> = <em>fs</em> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">–4 = <em>f</em> × 5</span><span class="math-line"><em>f</em> = –0.8 N <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p><em>f</em> is negative because it is in opposite direction to the motion.</p></aside>
+<p>(c) <em>f</em> = <em>ma</em> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">–0.8 = 2<em>a</em></span><span class="math-line"><em>a</em> = –0.4 m s<sup>–2</sup> <span class="mark">1</span></span><span class="math-line"><em>v</em> = <em>u</em> + <em>at</em> <span class="mark">1</span></span><span class="math-line">0 = 2 + (–0.4)<em>t</em></span><span class="math-line"><em>t</em> = 5 s <span class="mark">1</span></span></div>
+</article>
+<article class="skill-card note-section" id="ex4"><h3>Example 4</h3>
+<p>A student pushes a block of mass 2 kg with a force of 5 N for 3 m on a smooth surface. The force makes an angle of 25° with the horizontal.</p>
+<figure class="note-fig"><img src="images/fig11-p072-2.jpg" alt="Fig. 11.7" loading="lazy"><figcaption>Fig. 11.7</figcaption></figure>
+<p>(a) What is the work done by the student on the block? <span class="mark">(2 marks)</span></p>
+<p>(b) Find the final velocity of the block if it is initially at rest. <span class="mark">(2 marks)</span></p>
+<p>(c) If the student lifts the block and then walks through the same distance, what is the work done by the student on the block? <span class="mark">(2 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a) <em>W</em> = <em>Fs</em> cos <em>θ</em> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= 5 × 3 × cos 25°</span><span class="math-line">= 13.6 J <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>Resolve the force into two perpendicular components.</p></aside>
+<p>(b) By conservation of energy,</p>
+<p>work done on the block = gain in kinetic energy</p>
+<div class="math-block"><span class="math-line">13.6 = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>² <span class="mark">1</span></span><span class="math-line">13.6 = <span class="frac"><span>1</span><span>2</span></span>(2)<em>v</em>²</span><span class="math-line"><em>v</em> = 3.69 m s<sup>–1</sup> <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>There is no friction between the contact surfaces.</p></aside>
+<p>(c) The force acting on the block is perpendicular to the displacement, i.e. <em>θ</em> = 90°. <span class="mark">1</span></p>
+<p>No work is done on the block by the student. <span class="mark">1</span></p>
+</article>
+<article class="skill-card note-section" id="ex5"><h3>Example 5</h3>
+<p>An object is projected up a smooth inclined plane with a velocity of 2 m s<sup>–1</sup> as shown. The mass of the object is 0.1 kg. The plane makes an angle of 30° with the horizontal.</p>
+<figure class="note-fig"><img src="images/fig11-p073-1.jpg" alt="Fig. 11.8" loading="lazy"><figcaption>Fig. 11.8</figcaption></figure>
+<p>(a) Find the initial kinetic energy of the object. <span class="mark">(2 marks)</span></p>
+<p>(b) What distance has the object travelled before it begins to slide down the inclined plane? <span class="mark">(4 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a) K.E. = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>² <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= <span class="frac"><span>1</span><span>2</span></span>(0.1)(2)²</span><span class="math-line">= 0.2 J <span class="mark">1</span></span></div>
+<p>(b) Let <em>h</em> be the maximum height that the object has reached.</p>
+<p>By conservation of energy,</p>
+<div class="math-block"><span class="math-line"><em>mgh</em> = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>² <span class="mark">1</span></span><span class="math-line">(0.1)(9.81)<em>h</em> = 0.2</span><span class="math-line"><em>h</em> = 0.204 m <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>At the moment when the object begins to slide down the inclined plane, all its kinetic energy is changed into potential energy.</p></aside>
+<p>The distance travelled by the object = <span class="frac"><span><em>h</em></span><span>sin 30°</span></span> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= <span class="frac"><span>0.204</span><span>0.5</span></span></span><span class="math-line">= 0.408 m <span class="mark">1</span></span></div>
+</article>
+<article class="skill-card note-section" id="ex6"><h3>Example 6</h3>
+<p>A simple pendulum consists of a string and a bob. The length of the string is 1 m and the mass of the bob is 0.2 kg. The bob is pulled aside for a horizontal distance of 0.3 m and then released.</p>
+<p>(a) At the moment of release, what is the height of the bob above its equilibrium position? <span class="mark">(3 marks)</span></p>
+<p>(b) At the moment of release, what is the potential energy of the bob relative to its equilibrium position? <span class="mark">(2 marks)</span></p>
+<p>(c) Find the speed of the bob at the lowest point. <span class="mark">(2 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a)</p>
+<figure class="note-fig"><img src="images/fig11-p074-1.jpg" alt="Figure from the notes" loading="lazy"></figure>
+<p>Applying Pythagoras’ Theorem,</p>
+<div class="math-block"><span class="math-line">1² = <em>x</em>² + (0.3)² <span class="mark">1</span></span><span class="math-line"><em>x</em>² = 1 – 0.09</span><span class="math-line"><em>x</em> = 0.954 m <span class="mark">1</span></span></div>
+<p>∴ The height above the equilibrium position = 1 – 0.954</p>
+<div class="math-block"><span class="math-line">= 0.046 m <span class="mark">1</span></span></div>
+<p>(b) Potential energy of the bob = <em>mgh</em> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= (0.2)(9.81)(0.046)</span><span class="math-line">= 0.0903 J <span class="mark">1</span></span></div>
+<p>(c) At the lowest point, all the potential energy has been converted to kinetic energy.</p>
+<div class="math-block"><span class="math-line"><span class="frac"><span>1</span><span>2</span></span><em>mv</em>² = <em>mgh</em> <span class="mark">1</span></span><span class="math-line"><span class="frac"><span>1</span><span>2</span></span>(0.2)<em>v</em>² = 0.0903</span><span class="math-line"><em>v</em> = 0.950 m s<sup>–1</sup> <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>Assume the work done against air resistance is zero.</p></aside>
+</article>
+<article class="skill-card note-section" id="ex7"><h3>Example 7</h3>
+<p>Tom runs up a staircase of height 40 m from the ground in 45 s. The mass of Tom is 60 kg.</p>
+<p>(a) Find the potential energy gained by Tom. <span class="mark">(2 marks)</span></p>
+<p>(b) Estimate the power developed by him. <span class="mark">(2 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a) Potential energy gained by Tom = <em>mgh</em> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= (60)(9.81)(40)</span><span class="math-line">= 23544 J <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>Work done can be taken as the gain in potential energy.</p></aside>
+<p>(b) Power = <span class="frac"><span>Work done</span><span>Time taken</span></span> = <span class="frac"><span>23544</span><span>45</span></span> <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= 523.2 W <span class="mark">1</span></span></div>
+</article>
+<article class="skill-card note-section" id="ex8"><h3>Example 8</h3>
+<p>Thomas drives a car of mass 1200 kg along a level road. The car travels at 50 km h<sup>–1</sup> initially and then accelerates to 80 km h<sup>–1</sup> in 5 s.</p>
+<p>(a) What is the change in kinetic energy of the car? <span class="mark">(3 marks)</span></p>
+<p>(b) Find the driving force of the car during these 5 s. Assume air resistance is negligible. <span class="mark">(2 marks)</span></p>
+<p>(c) When the speed of the car reaches 80 km h<sup>–1</sup>, Thomas applies the brake and the car comes to rest finally. If the braking force of the car is 5000 N, find the braking distance of the car. <span class="mark">(2 marks)</span></p>
+<h4 class="solution-h">SOLUTION</h4>
+<p>(a) Kinetic energy gained = <span class="frac"><span>1</span><span>2</span></span><em>mv</em>² – <span class="frac"><span>1</span><span>2</span></span><em>mu</em>² <span class="mark">1</span></p>
+<div class="math-block"><span class="math-line">= <span class="frac"><span>1</span><span>2</span></span>(1200)( <span class="frac"><span>80</span><span>3.6</span></span> )² – <span class="frac"><span>1</span><span>2</span></span>(1200)( <span class="frac"><span>50</span><span>3.6</span></span> )² <span class="mark">1</span></span><span class="math-line">= 1.81 × 10<sup>5</sup> J <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p>We should change the unit of speed to m s<sup>–1</sup>.</p></aside>
+<p>(b) Acceleration <em>a</em> of the car = <span class="frac"><span><em>v</em> – <em>u</em></span><span><em>t</em></span></span> = <span class="frac"><span> ( <span class="frac"><span>80</span><span>3.6</span></span> ) – ( <span class="frac"><span>50</span><span>3.6</span></span> ) </span><span>5</span></span></p>
+<div class="math-block"><span class="math-line">= 1.67 m s<sup>–2</sup> <span class="mark">1</span></span></div>
+<p>Driving force <em>F</em><sub>D</sub> = <em>ma</em> = (1200)(1.67) = 2000 N <span class="mark">1</span></p>
+<p>(c) By conservation of energy,</p>
+<p>change in kinetic energy of the car = work done by the braking</p>
+<div class="math-block"><span class="math-line"><span class="frac"><span>1</span><span>2</span></span><em>mv</em>² – <span class="frac"><span>1</span><span>2</span></span><em>mu</em>² = <em>F</em><sub>B</sub><em>s</em> <span class="mark">1</span></span><span class="math-line">0 – <span class="frac"><span>1</span><span>2</span></span>(1200)( <span class="frac"><span>80</span><span>3.6</span></span> )² = –5000<em>s</em></span><span class="math-line"><em>s</em> = 59.3 m <span class="mark">1</span></span></div>
+<aside class="note-box"><strong>Note</strong><p><em>F</em><sub>B</sub> is negative because it is in opposite direction to the motion.</p></aside>
+</article>
+      </div>
+      <details class="scan-details" id="part-scans">
+        <summary>Original scanned pages (sign in to view)</summary>
+        <p class="section-subtitle" id="scan-status">The original scanned pages are only available to signed-in students.</p>
+        <div class="note-pages" id="scan-pages" data-prefix="ch11-page-" data-first="1" data-last="9"></div>
+      </details>
+    </div>
+  </section>
+  <footer class="site-footer"><div class="container"><p>Keep learning, keep growing.</p></div></footer>
+  <script src="menu-data.js"></script>
+  <script src="menu-builder.js"></script>
+  <script src="menu.js"></script>
+  <script src="site-search.js"></script>
+  <script src="lightbox.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="auth.js"></script>
+  <script src="scans.js"></script>
+</body>
+</html>

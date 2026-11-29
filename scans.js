@@ -5,7 +5,7 @@
   "use strict";
   const details = document.getElementById("part-scans"), box = document.getElementById("scan-pages"), status = document.getElementById("scan-status");
   if (!details || !box || !status) return;
-  const BUCKET = "notes-scans", first = parseInt(box.dataset.first, 10), last = parseInt(box.dataset.last, 10);
+  const BUCKET = "notes-scans", PREFIX = box.dataset.prefix || "page-", first = parseInt(box.dataset.first, 10), last = parseInt(box.dataset.last, 10);
   const pad = (n) => String(n).padStart(2, "0");
   let loaded = false, loading = false;
 
@@ -24,7 +24,7 @@
       if (error || !u || !u.user) { showSignIn(); return; }
       status.textContent = "Loading the scanned pages…";
       const pages = []; for (let n = first; n <= last; n++) pages.push(n);
-      const { data, error: e2 } = await window.PL.db.storage.from(BUCKET).createSignedUrls(pages.map((n) => "page-" + pad(n) + ".jpg"), 3600);
+      const { data, error: e2 } = await window.PL.db.storage.from(BUCKET).createSignedUrls(pages.map((n) => PREFIX + pad(n) + ".jpg"), 3600);
       if (e2 || !data) throw e2 || new Error("no data");
       box.textContent = "";
       data.forEach((row, i) => {

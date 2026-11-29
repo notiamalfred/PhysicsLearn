@@ -2,6 +2,7 @@ const MENU_ITEMS = [
   { label: "Home", href: "index.html" },
   { label: "Position and Movement", href: "position-and-movement.html" },
   { label: "Force and Motion", href: "force-and-motion.html" },
+  { label: "Work, Energy and Power", href: "work-energy-and-power.html" },
   { label: "Glossary", href: "glossary.html" },
   { label: "Practice", href: "questions.html" },
   { label: "Login", href: "login.html" },
